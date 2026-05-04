@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Flask Chat Cache Demo</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}" />
+</head>
+<body>
+  <main class="container">
+    <h1>Демо чату: кешування + Flask</h1>
+    <p class="hint">
+      Надішли однакове повідомлення двічі. Перша відповідь має бути повільнішою, друга — з кешу.
+    </p>
+
+    <section id="chat" class="chat"></section>
+
+    <form id="chat-form" class="chat-form">
+      <input id="message-input" type="text" placeholder="Введи повідомлення..." required />
+      <button type="submit">Надіслати</button>
+      <button type="button" id="send-again">Надіслати останнє ще раз</button>
+    </form>
+  </main>
+
+  <script src="{{ url_for('static', filename='app.js') }}"></script>
+</body>
+</html>
